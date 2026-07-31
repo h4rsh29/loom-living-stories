@@ -161,7 +161,7 @@ AI_MODEL=gpt-4o-mini
 ### 3. Start the server
 
 ```bash
-uvicorn main:app --reload
+uvicorn main:app
 ```
 
 Open [http://localhost:8000](http://localhost:8000). The story engine is ready.
